@@ -22,9 +22,8 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-
       - name: Install Capacitor and plugins
-        run: npm ci
+        run: npm install
 
       - name: Create the Android project
         run: npx cap add android
