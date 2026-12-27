@@ -8,6 +8,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: little-learners-android
     steps:
       - name: Get the code
         uses: actions/checkout@v4
@@ -22,6 +25,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
+
       - name: Install Capacitor and plugins
         run: npm install
 
@@ -53,4 +57,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: LittleLearners-APK
-          path: LittleLearners.apk
+          path: little-learners-android/LittleLearners.apk
