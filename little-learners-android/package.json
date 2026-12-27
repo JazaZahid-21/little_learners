@@ -1,0 +1,16 @@
+{
+  "name": "little-learners",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Little Learners: educational app for children aged 3-5 (Android build with Capacitor)",
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^9.0.1",
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.1"
+  }
+}

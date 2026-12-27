@@ -1,0 +1,8 @@
+{
+  "appId": "com.littlelearners.app",
+  "appName": "Little Learners",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#4bbff0"
+  }
+}
